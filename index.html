@@ -50,34 +50,25 @@ h1 {
     margin-bottom: 35px;
 }
 
+/* VIVA BOOK PUBLICATION LOGO */
+
 .logo {
-    width: 190px;
-    height: 190px;
+    width: 250px;
+    height: 250px;
     margin: auto;
-    border: 7px double #17365d;
-    border-radius: 50%;
     background: white;
+    border-radius: 50%;
+    overflow: hidden;
     display: flex;
-    flex-direction: column;
     align-items: center;
     justify-content: center;
-    color: #17365d;
 }
 
-.logo .vbp {
-    font-size: 48px;
-    font-weight: bold;
-    color: #c28b19;
-}
-
-.logo .book {
-    font-size: 39px;
-}
-
-.logo small {
-    font-size: 17px;
-    font-weight: bold;
-    letter-spacing: 1px;
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
 }
 
 .brand {
@@ -145,6 +136,11 @@ h1 {
         font-size: 34px;
     }
 
+    .logo {
+        width: 220px;
+        height: 220px;
+    }
+
     .brand {
         font-size: 31px;
     }
@@ -183,10 +179,8 @@ h1 {
     <h1>Work From Home Job ✍️</h1>
 
     <div class="logo">
-        <div class="vbp">VBP</div>
-        <div class="book">📖</div>
-        <small>VIVA BOOK</small>
-        <small>PUBLICATION</small>
+        <img src="viva-logo.jpg"
+             alt="Viva Book Publication Logo">
     </div>
 
     <div class="brand">
