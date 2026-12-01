@@ -9,6 +9,27 @@
 
 <meta name="description" content="Viva Book Publication - Work From Home Writing and Content Projects.">
 
+<!-- META PIXEL CODE -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '1882320342760971');
+fbq('track', 'PageView');
+</script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1882320342760971&ev=PageView&noscript=1"/>
+</noscript>
+<!-- END META PIXEL CODE -->
+
 <style>
 * {
     margin: 0;
@@ -213,7 +234,10 @@ h1 {
         Limited Seats Available – Apply Today 🚀
     </div>
 
+    <!-- TELEGRAM JOIN BUTTON -->
+
     <a class="join-btn"
+       id="joinTelegram"
        href="https://t.me/+lve-Tshu3zA4MmI1"
        target="_blank"
        rel="noopener noreferrer">
@@ -229,6 +253,26 @@ h1 {
     </div>
 
 </div>
+
+<!-- JOIN CLICK TRACKING -->
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+
+    var joinButton = document.getElementById('joinTelegram');
+
+    if (joinButton) {
+        joinButton.addEventListener('click', function() {
+
+            if (typeof fbq === 'function') {
+                fbq('trackCustom', 'Join Click');
+            }
+
+        });
+    }
+
+});
+</script>
 
 </body>
 </html>
