@@ -2,274 +2,443 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7fc">
+  <title>VIVA BOOK PUBLICATION | Work From Home</title>
+  <meta name="description" content="Viva Book Publication - writing and content project information and community updates.">
 
-<title>Viva Book Publication - Work From Home</title>
-<meta name="description" content="Viva Book Publication - Work From Home Writing and Content Projects.">
+  <!-- META PIXEL -->
+  <script>
+    !function(f,b,e,v,n,t,s) {
+      if(f.fbq)return;
+      n=f.fbq=function(){n.callMethod ?
+        n.callMethod.apply(n,arguments) : n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;
+      n.push=n;
+      n.loaded=!0;
+      n.version='2.0';
+      n.queue=[];
+      t=b.createElement(e);
+      t.async=!0;
+      t.src=v;
+      s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s);
+    }(window, document, 'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
 
-<!-- META PIXEL CODE -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1882320342760971');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1882320342760971&ev=PageView&noscript=1"
+      alt="">
+  </noscript>
+  <!-- END META PIXEL -->
 
-fbq('init', '1882320342760971');
-fbq('track', 'PageView');
-</script>
-
-<noscript>
-<img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1882320342760971&ev=PageView&noscript=1"/>
-</noscript>
-<!-- END META PIXEL CODE -->
-
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background: #f5efe3;
-    color: #222;
-    padding: 25px 15px;
-}
-
-.container {
-    max-width: 650px;
-    margin: auto;
-    background: #fffaf0;
-    border-radius: 35px;
-    padding: 30px 25px;
-    text-align: center;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
-}
-
-.tag {
-    display: inline-block;
-    background: #e5ffed;
-    color: #087b38;
-    padding: 12px 25px;
-    border-radius: 30px;
-    font-size: 21px;
-    font-weight: bold;
-    margin-bottom: 28px;
-}
-
-h1 {
-    font-size: 43px;
-    color: #111827;
-    margin-bottom: 35px;
-}
-
-/* VIVA BOOK PUBLICATION LOGO */
-
-.logo {
-    width: 250px;
-    height: 250px;
-    margin: 25px auto;
-    background: white;
-    border-radius: 50%;
-    overflow: hidden;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.logo img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    display: block;
-}
-
-.brand {
-    font-size: 39px;
-    color: #087b38;
-    font-weight: bold;
-    margin-top: 30px;
-    margin-bottom: 18px;
-}
-
-.subtitle {
-    font-size: 25px;
-    line-height: 1.5;
-    color: #555;
-    margin-bottom: 35px;
-}
-
-.benefits {
-    text-align: left;
-    margin-bottom: 30px;
-}
-
-.benefits p {
-    font-size: 24px;
-    margin: 18px 0;
-    line-height: 1.4;
-}
-
-.seats {
-    font-size: 23px;
-    color: #ad5935;
-    margin: 30px 0 40px;
-}
-
-.join-btn {
-    display: block;
-    width: 100%;
-    background: #087bd1;
-    color: white;
-    text-decoration: none;
-    padding: 27px 12px;
-    font-size: 23px;
-    font-weight: bold;
-    border-radius: 27px;
-    transition: 0.3s;
-}
-
-.join-btn:hover {
-    background: #0565ae;
-}
-
-.note {
-    font-size: 22px;
-    color: #444;
-    line-height: 1.6;
-    margin-top: 38px;
-}
-
-@media(max-width:480px) {
-    .container {
-        padding: 25px 18px;
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
     }
 
-    h1 {
-        font-size: 34px;
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f7fc;
+      color: #172033;
+      padding: 28px 15px 45px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .online-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 11px;
+      padding: 11px 22px;
+      margin-bottom: 27px;
+      border: 1px solid #b9ead7;
+      border-radius: 40px;
+      background: #effff8;
+      color: #168565;
+      font-size: 17px;
+      font-weight: 700;
+      box-shadow: 0 2px 8px rgba(23,160,117,.08);
+    }
+
+    .online-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: #20b889;
+      display: inline-block;
     }
 
     .logo {
-        width: 220px;
-        height: 220px;
+      width: 160px;
+      height: 160px;
+      margin: 0 auto 29px;
+      padding: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #fff;
+      border: 1px solid #e5e9f0;
+      border-radius: 50%;
+      box-shadow: 0 7px 22px rgba(20,36,65,.10);
+      overflow: hidden;
+    }
+
+    .logo img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 50%;
     }
 
     .brand {
-        font-size: 31px;
+      color: #172033;
+      font-size: clamp(27px, 5vw, 38px);
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -.7px;
+      margin-bottom: 10px;
     }
 
     .subtitle {
-        font-size: 21px;
+      color: #3266b7;
+      font-size: clamp(18px, 3.8vw, 25px);
+      line-height: 1.45;
+      font-weight: 600;
+      margin-bottom: 23px;
     }
 
-    .benefits p {
-        font-size: 19px;
+    .trust-line {
+      color: #4b5563;
+      font-size: 17px;
+      line-height: 1.5;
+      margin-bottom: 28px;
     }
 
-    .seats {
-        font-size: 20px;
+    .stars {
+      color: #f5c928;
+      font-size: 25px;
+      letter-spacing: 1px;
+      vertical-align: -2px;
+    }
+
+    .notice {
+      display: inline-block;
+      padding: 11px 20px;
+      margin-bottom: 30px;
+      border: 1px solid #c8dff5;
+      border-radius: 35px;
+      background: #f5faff;
+      color: #3266b7;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .main-heading {
+      color: #172033;
+      font-size: clamp(27px, 5.4vw, 39px);
+      line-height: 1.2;
+      letter-spacing: -.7px;
+      margin-bottom: 27px;
+    }
+
+    .description {
+      max-width: 670px;
+      margin: 0 auto 39px;
+      color: #687386;
+      font-size: 19px;
+      line-height: 1.65;
     }
 
     .join-btn {
-        font-size: 19px;
+      width: 100%;
+      max-width: 660px;
+      min-height: 96px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      margin: 0 auto 14px;
+      padding: 20px 16px;
+      border-radius: 24px;
+      background: #2455df;
+      color: #fff;
+      text-decoration: none;
+      font-size: clamp(19px, 4vw, 26px);
+      font-weight: 800;
+      box-shadow: 0 13px 28px rgba(36,85,223,.22);
+      transition: transform .2s, box-shadow .2s, background .2s;
     }
 
-    .note {
-        font-size: 18px;
+    .join-btn:hover {
+      background: #1748cc;
+      transform: translateY(-2px);
+      box-shadow: 0 16px 32px rgba(36,85,223,.28);
     }
-}
-</style>
+
+    .telegram-icon {
+      width: 32px;
+      height: 32px;
+      flex: 0 0 32px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: #fff;
+      color: #2455df;
+      font-size: 18px;
+    }
+
+    .free-note {
+      color: #748096;
+      font-size: 17px;
+      line-height: 1.5;
+      margin-bottom: 48px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 13px;
+      margin: 0 auto 52px;
+    }
+
+    .stat-card {
+      padding: 23px 7px;
+      background: #fff;
+      border: 1px solid #e5e9f0;
+      border-radius: 20px;
+      box-shadow: 0 3px 10px rgba(25,40,65,.06);
+    }
+
+    .stat-card strong {
+      display: block;
+      color: #3266b7;
+      font-size: 21px;
+      margin-bottom: 9px;
+    }
+
+    .stat-card span {
+      color: #4b5563;
+      font-size: 15px;
+    }
+
+    .why-heading {
+      color: #263247;
+      font-size: 24px;
+      line-height: 1.3;
+      margin-bottom: 20px;
+    }
+
+    .why-description {
+      color: #748096;
+      font-size: 18px;
+      line-height: 1.6;
+      margin: 0 auto 27px;
+    }
+
+    .features {
+      display: grid;
+      gap: 14px;
+      text-align: left;
+    }
+
+    .feature-card {
+      padding: 22px;
+      background: #fff;
+      border: 1px solid #e5e9f0;
+      border-radius: 20px;
+      box-shadow: 0 3px 10px rgba(25,40,65,.04);
+    }
+
+    .feature-card h3 {
+      color: #172033;
+      font-size: 19px;
+      margin-bottom: 9px;
+    }
+
+    .feature-card p {
+      color: #748096;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .footer-note {
+      margin-top: 30px;
+      color: #8993a3;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 30px 18px 42px;
+      }
+
+      .online-badge {
+        padding: 10px 16px;
+        font-size: 15px;
+      }
+
+      .logo {
+        width: 145px;
+        height: 145px;
+      }
+
+      .description {
+        font-size: 17px;
+        margin-bottom: 31px;
+      }
+
+      .join-btn {
+        min-height: 82px;
+        border-radius: 21px;
+        gap: 11px;
+      }
+
+      .stats {
+        gap: 8px;
+      }
+
+      .stat-card {
+        padding: 19px 4px;
+        border-radius: 16px;
+      }
+
+      .stat-card strong {
+        font-size: 18px;
+      }
+
+      .stat-card span {
+        font-size: 13px;
+      }
+
+      .why-heading {
+        font-size: 22px;
+      }
+    }
+  </style>
 </head>
 
 <body>
+  <main class="container">
 
-<div class="container">
-
-    <div class="tag">
-        simple work - weekly payment
+    <div class="online-badge">
+      <span class="online-dot"></span>
+      Writing &amp; Content Community
     </div>
 
-    <h1>Work From Home Job ✍️</h1>
-
-    <!-- ORIGINAL VIVA LOGO -->
-
     <div class="logo">
-        <img
+      <img
         src="https://raw.githubusercontent.com/officialraj5447/Vivabookpublication/main/IMG-20261201-WA0014.jpg"
         alt="Viva Book Publication Logo">
     </div>
 
-    <div class="brand">
-        Viva Book Publication
+    <h1 class="brand">VIVA BOOK PUBLICATION 📚📦</h1>
+    <p class="subtitle">100% Free Access. No Experience Required</p>
+
+    <div class="trust-line">
+      <span class="stars">★★★★★</span>
+      &nbsp; Writing Projects • Community Updates
     </div>
 
-    <div class="subtitle">
-        Start your Work-From-Home journey with us! 🏡
-    </div>
+    <div class="notice">⚡ &nbsp; Start Working From Home Today</div>
 
-    <div class="benefits">
-        <p>✅ Earn ₹22,000 – ₹45,000 per month</p>
-        <p>✅ Simple Writing & Content Projects</p>
-        <p>✅ Open for all writers and contributors</p>
-        <p>✅ No Experience Required</p>
-        <p>✅ Fresher and Students can Apply</p>
-    </div>
+    <h2 class="main-heading">Work From Home Opportunities</h2>
 
-    <div class="seats">
-        Limited Seats Available – Apply Today 🚀
-    </div>
-
-    <!-- TELEGRAM JOIN BUTTON -->
+    <p class="description">
+      Discover writing and content projects, flexible work options,
+      and practical guidance to help you explore remote work.
+    </p>
 
     <a class="join-btn"
        id="joinTelegram"
        href="https://t.me/+lve-Tshu3zA4MmI1"
        target="_blank"
        rel="noopener noreferrer">
-
-       JOIN TELEGRAM & START WORK
-
+      <span class="telegram-icon">➤</span>
+      <span>Join Free Telegram Channel</span>
+      <span>→</span>
     </a>
 
-    <div class="note">
-        NOTE - This is a genuine handwriting based work opportunity.
-        <br>
-        Read details carefully before applying
+    <div class="free-note">
+      Check the project details carefully before applying
     </div>
 
-</div>
+    <section class="stats" aria-label="Community information">
+      <div class="stat-card">
+        <strong>Writing</strong>
+        <span>Projects</span>
+      </div>
+      <div class="stat-card">
+        <strong>Flexible</strong>
+        <span>Work Options</span>
+      </div>
+      <div class="stat-card">
+        <strong>Helpful</strong>
+        <span>Guidance</span>
+      </div>
+    </section>
 
-<!-- CORRECT JOIN TRACKING -->
+    <section>
+      <h2 class="why-heading">WHY JOIN OUR COMMUNITY?</h2>
+      <p class="why-description">
+        Explore writing projects and get useful information through the community.
+      </p>
 
-<script>
-document.addEventListener('DOMContentLoaded', function() {
+      <div class="features">
+        <article class="feature-card">
+          <h3>📝 Writing &amp; Content Projects</h3>
+          <p>Explore project details and requirements shared with applicants.</p>
+        </article>
 
-    var joinButton = document.getElementById('joinTelegram');
+        <article class="feature-card">
+          <h3>🤝 Helpful Community</h3>
+          <p>Connect with other members and ask questions about the application process.</p>
+        </article>
 
-    if (joinButton) {
+        <article class="feature-card">
+          <h3>📢 Regular Updates</h3>
+          <p>Check the Telegram community for project announcements and updates.</p>
+        </article>
+      </div>
+    </section>
 
-        joinButton.addEventListener('click', function() {
+    <p class="footer-note">
+      Please verify project details, payment terms, and eligibility before applying.
+      Earnings are not guaranteed and may vary by project.
+    </p>
 
-            if (typeof fbq === 'function') {
+  </main>
 
-                fbq('trackCustom', 'JoinClick');
+  <!-- META PIXEL JOIN EVENTS -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var joinButton = document.getElementById('joinTelegram');
 
-                fbq('track', 'Lead');
-
-            }
-
+      if (joinButton) {
+        joinButton.addEventListener('click', function () {
+          if (typeof window.fbq === 'function') {
+            window.fbq('track', 'Subscribe');
+            window.fbq('trackCustom', 'JoinClick');
+          }
         });
-
-    }
-
-});
-</script>
+      }
+    });
+  </script>
 </body>
 </html>
