@@ -246,7 +246,7 @@ h1 {
 
 </div>
 
-<!-- LEAD AND SUBSCRIBE TRACKING -->
+<!-- CORRECT JOIN TRACKING -->
 
 <script>
 document.addEventListener('DOMContentLoaded', function() {
@@ -254,18 +254,22 @@ document.addEventListener('DOMContentLoaded', function() {
     var joinButton = document.getElementById('joinTelegram');
 
     if (joinButton) {
+
         joinButton.addEventListener('click', function() {
 
             if (typeof fbq === 'function') {
+
                 fbq('trackCustom', 'JoinClick');
+
                 fbq('track', 'Lead');
+
             }
 
         });
+
     }
 
 });
 </script>
-
 </body>
 </html>
