@@ -257,11 +257,8 @@ document.addEventListener('DOMContentLoaded', function() {
         joinButton.addEventListener('click', function() {
 
             if (typeof fbq === 'function') {
-
+                fbq('trackCustom', 'JoinClick');
                 fbq('track', 'Lead');
-
-                fbq('track', 'Subscribe');
-
             }
 
         });
